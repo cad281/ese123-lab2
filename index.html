@@ -139,13 +139,14 @@ ol.flow{margin:0;padding-left:1.3em;display:grid;gap:6px;max-width:68ch}
   <div class="eyebrow">ESE 123 · Laboratory 2 · TA walkthrough</div>
   <h1>The Digital Multimeter (DMM)</h1>
   <p class="lede">The Keysight 34461A is the most precise instrument on your bench. This lab teaches its four jobs (DC volts, DC current, resistance, continuity), uses it to check Kirchhoff’s voltage law, and shows two traps every engineer falls into once: plugging into the wrong input, and the meter changing the circuit it measures.</p>
-  <nav class="labnav" aria-label="All labs"><a href="https://cad281.github.io/ese123-fall2026/">⌂ Home</a><span>ESE 123 labs:</span><a href="https://cad281.github.io/ese123-lab1/">Lab 1</a> <a href="https://cad281.github.io/ese123-lab2/" aria-current="page">Lab 2</a> <a href="https://cad281.github.io/ese123-lab3/">Lab 3</a> <a href="https://cad281.github.io/ese123-lab4/">Lab 4</a> <a href="https://cad281.github.io/ese123-lab5/">Lab 5</a> <a href="https://cad281.github.io/ese123-lab6/">Lab 6</a> <a href="https://cad281.github.io/ese123-lab7/">Lab 7</a> <a href="https://cad281.github.io/ese123-lab8/">Lab 8</a> <a href="https://cad281.github.io/ese123-lab9/">Lab 9</a> <a href="https://cad281.github.io/ese123-lab10/">Lab 10</a> <a href="https://cad281.github.io/ese123-lab11/">Lab 11</a> <a href="https://cad281.github.io/ese123-lab12/">Lab 12</a></nav>
+  <nav class="labnav" aria-label="All labs"><a href="https://cad281.github.io/ese123-fall2026/">⌂ Home</a><a class="lec" href="https://cad281.github.io/ese123-fall2026/lecture/">Lecture notes</a><span>ESE 123 labs:</span><a href="https://cad281.github.io/ese123-lab1/">Lab 1</a> <a href="https://cad281.github.io/ese123-lab2/" aria-current="page">Lab 2</a> <a href="https://cad281.github.io/ese123-lab3/">Lab 3</a> <a href="https://cad281.github.io/ese123-lab4/">Lab 4</a> <a href="https://cad281.github.io/ese123-lab5/">Lab 5</a> <a href="https://cad281.github.io/ese123-lab6/">Lab 6</a> <a href="https://cad281.github.io/ese123-lab7/">Lab 7</a> <a href="https://cad281.github.io/ese123-lab8/">Lab 8</a> <a href="https://cad281.github.io/ese123-lab9/">Lab 9</a> <a href="https://cad281.github.io/ese123-lab10/">Lab 10</a> <a href="https://cad281.github.io/ese123-lab11/">Lab 11</a> <a href="https://cad281.github.io/ese123-lab12/">Lab 12</a></nav>
   <nav class="toc" aria-label="Sections">
     <a href="#inputs">1 · Volts vs amps inputs</a>
     <a href="#kvl">2 · Series sources &amp; KVL</a>
     <a href="#ohms">3 · Measuring resistance</a>
     <a href="#loading">4 · Powered circuits</a>
     <a href="#divider">5 · Voltage divider</a>
+    <a href="#lecture-exam">★ Lecture &amp; exam practice</a>
     <a href="#formulas">6 · Formula sheet</a>
     <a href="#practice">7 · Practice questions</a>
     <a href="#report">8 · Report guide</a>
@@ -273,6 +274,138 @@ ol.flow{margin:0;padding-left:1.3em;display:grid;gap:6px;max-width:68ch}
   </div>
 </section>
 
+<!--XQ-START-->
+<section class="lab" id="lecture-exam">
+  <div class="steps-tag">From the lectures &amp; the exams</div>
+  <h2>Lecture notes &amp; exam practice</h2>
+  <p>New to this? Read the lectures below first: each one explains the ideas behind this lab step by step, with the slides from class and a short quiz. Then try the exam-style questions.</p>
+  <div class="leclinks"><a href="https://cad281.github.io/ese123-fall2026/lecture/#ground"><img loading="lazy" src="https://cad281.github.io/ese123-fall2026/lecture/img/image1.jpg" alt=""><b>2. Prefixes, ground &amp; current direction</b><span>Before measuring anything you need a reference. Heights are measured from sea level; voltages are measured from ground. And every current needs a refe…</span><span class="pill">4-question lecture quiz</span></a><a href="https://cad281.github.io/ese123-fall2026/lecture/#ohm"><img loading="lazy" src="https://cad281.github.io/ese123-fall2026/lecture/img/image150.jpg" alt=""><b>3. Ohm’s law, sign conventions &amp; resistor power</b><span>A resistor turns voltage into a proportional current: V = I·R. The power it turns into heat is P = V·I = I²R = V²/R. Every resistor has a power rating…</span><span class="pill">4-question lecture quiz</span></a><a href="https://cad281.github.io/ese123-fall2026/lecture/#kvl"><img loading="lazy" src="https://cad281.github.io/ese123-fall2026/lecture/img/image181.jpg" alt=""><b>6. Lumped circuits &amp; Kirchhoff’s voltage law</b><span>KVL: around any closed loop, the voltage rises equal the voltage drops (they add to zero). It works because in the lumped-circuit model wires are idea…</span><span class="pill">4-question lecture quiz</span></a><a href="https://cad281.github.io/ese123-fall2026/lecture/#kcl"><img loading="lazy" src="https://cad281.github.io/ese123-fall2026/lecture/img/image30.jpg" alt=""><b>7. KCL, series &amp; parallel, voltage divider</b><span>KCL: the currents into any node add to zero (what flows in flows out). With KVL and KCL you can derive the two most useful shortcuts: series resistors…</span><span class="pill">4-question lecture quiz</span></a><a href="https://cad281.github.io/ese123-fall2026/lecture/#meters"><img loading="lazy" src="https://cad281.github.io/ese123-fall2026/lecture/img/image107.jpg" alt=""><b>8. Voltmeters, ammeters, ohmmeters &amp; the DMM</b><span>An ideal meter measures without disturbing the circuit: it uses zero power. That one rule tells you everything: a voltmeter must draw no current (infi…</span><span class="pill">4-question lecture quiz</span></a></div>
+  <p class="small">All lectures: <a href="https://cad281.github.io/ese123-fall2026/lecture/">ESE 123 lecture notes</a></p>
+  <h3>Exam &amp; quiz practice · 24 questions for Lab 2</h3>
+  <p class="small">From the final review, the 2023 practice final, the 35-question practice set and the midterm review. For a number, type it (in the unit shown) and press <b>Check</b> (within 1.5% counts). Otherwise press <b>Show answer</b> and mark yourself. Your progress is saved in this browser.</p>
+  <div class="xq" id="xqLab"></div>
+<style>/* xq: self-check quiz used by the lecture page and the lab "Lecture & exam practice" sections */
+.xq-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--f-mono);font-size:.85rem}
+.xq-bar .xq-meter{flex:1;min-width:140px;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.xq-bar .xq-meter i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+ol.xq-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:xq}
+ol.xq-list>li{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:10px;counter-increment:xq}
+ol.xq-list>li.ok{border-left-color:var(--ok)}
+ol.xq-list>li.no{border-left-color:var(--warn)}
+.xq-src{font-family:var(--f-mono);font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.xq-src::before{content:"Q" counter(xq) " · ";color:var(--accent);font-weight:600}
+.xq-q{max-width:72ch}
+.xq-q pre,.xq-e pre{font-family:var(--f-mono);font-size:.82rem;background:var(--scr);color:#dfe7ef;padding:10px 12px;border-radius:8px;overflow-x:auto;margin:6px 0}
+.xq-q code,.xq-e code{font-family:var(--f-mono);font-size:.88em}
+.xq-q img{max-width:min(100%,420px);border-radius:8px;border:1px solid var(--line);display:block;margin-top:8px;background:#fff}
+.xq-q ul{margin:6px 0 0;padding-left:1.2em}
+.xq-opts{display:grid;gap:6px}
+.xq-opts label{display:flex;gap:8px;align-items:flex-start;padding:7px 10px;border:1px solid var(--line);border-radius:8px;cursor:pointer;background:var(--bg)}
+.xq-opts label:hover{border-color:var(--accent)}
+.xq-opts label.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--panel))}
+.xq-opts label.wrong{border-color:var(--warn);background:var(--warn-soft)}
+.xq-opts input{margin-top:5px;accent-color:var(--accent)}
+.xq-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.xq-row input[type=text]{font:inherit;font-family:var(--f-mono);font-size:.9rem;padding:6px 8px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:150px}
+.xq-fb{font-family:var(--f-mono);font-size:.85rem}
+.xq-fb.ok{color:var(--ok)}.xq-fb.no{color:var(--warn)}
+.xq-ans{display:none;gap:6px;padding:10px 12px;border-radius:8px;background:var(--accent-soft)}
+.xq-ans.show{display:grid}
+.xq-ans b.xq-a{font-family:var(--f-mono)}
+.xq-e{font-size:.93rem;white-space:pre-line}
+.xq-self{display:flex;gap:6px;flex-wrap:wrap}
+/* lecture figures */
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.figs figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:grid}
+.figs figure img{width:100%;height:auto;display:block;cursor:zoom-in;background:#222}
+.figs figcaption{font-size:.86rem;padding:8px 10px;color:var(--muted)}
+.figs.more figure img{aspect-ratio:4/3;object-fit:cover}
+dialog.zoom{border:none;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog.zoom::backdrop{background:rgba(0,0,0,.82)}
+dialog.zoom img{max-width:96vw;max-height:90vh;display:block;border-radius:8px}
+dialog.zoom p{color:#eee;font-size:.9rem;margin:6px 0 0;max-width:none}
+ol.steps{margin:0;padding-left:1.4em;display:grid;gap:8px;max-width:72ch}
+ol.steps li::marker{font-family:var(--f-mono);color:var(--accent);font-weight:600}
+.ex{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:8px}
+.ex h3::before{content:"Worked example · ";color:var(--accent);font-family:var(--f-mono);font-size:.8rem;font-weight:400}
+.ex ol{margin:0;padding-left:1.3em;display:grid;gap:4px;font-family:var(--f-mono);font-size:.9rem}
+.ex .res{font-family:var(--f-mono);font-weight:600;color:var(--accent)}
+.labchips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.labchips a{font-family:var(--f-mono);font-size:.78rem;text-decoration:none;padding:3px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);border:1px solid transparent}
+.labchips a:hover{border-color:var(--accent)}
+details.raw{background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:10px 14px}
+details.raw summary{cursor:pointer;font-family:var(--f-mono);font-size:.85rem;color:var(--muted)}
+details.raw .rawtxt{margin-top:10px;font-size:.9rem;display:grid;gap:2px}
+details.raw .rawtxt h4{font-family:var(--f-display);font-size:1.05rem;margin:10px 0 2px}
+details.raw .rawtxt p{max-width:none}
+.tocgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.tocgrid a{display:grid;gap:2px;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.tocgrid a:hover{border-color:var(--accent)}
+.tocgrid a small{font-family:var(--f-mono);font-size:.72rem;color:var(--muted)}
+.leclinks{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.leclinks a{display:grid;gap:4px;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.leclinks a:hover{border-color:var(--accent)}
+.leclinks a b{font-family:var(--f-display);font-size:1.08rem}
+.leclinks a span{font-size:.88rem;color:var(--muted)}
+.leclinks img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#2a2f36}
+nav.labnav a.lec{font-weight:600}
+</style>
+<script>
+(()=>{/* xq quiz: xqRender(hostEl, items, storageKey). item = {src, q, img?, opts?, multi?, c?, a, e} (HTML allowed) */
+(function(){
+  const store=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return {}}};
+  const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+  const num=s=>{const m=String(s).replace(/<[^>]+>/g,'').replace(/,/g,'').match(/^\s*[−-]?\d*\.?\d+(e[−-]?\d+)?(?![0-9A-Za-z.×(])/i);return m?parseFloat(m[0].replace('−','-')):null};
+  const unit=s=>{const t=String(s).replace(/<[^>]+>/g,'').replace(/,/g,'').replace(/^\s*[−-]?\d*\.?\d+(e[−-]?\d+)?\s*/i,'');const u=t.split(/[\s(·,;]/)[0];return u&&u.length<6?u:''};
+  function render(host,items,key){
+    if(!host||!items||!items.length)return;
+    const st=store(key);
+    host.innerHTML=`<div class="xq-bar"><span class="xq-score"></span><span class="xq-meter"><i></i></span><button type="button" class="xq-reset">Start over</button></div><ol class="xq-list"></ol>`;
+    const ol=host.querySelector('ol'),sc=host.querySelector('.xq-score'),bar=host.querySelector('.xq-meter i');
+    const upd=()=>{const ok=Object.values(st).filter(v=>v===1).length;sc.textContent=`${ok} of ${items.length} correct`;bar.style.width=(100*ok/items.length)+'%';save(key,st)};
+    items.forEach((it,i)=>{
+      const id=it.id||String(i);const li=document.createElement('li');
+      const isNum=!it.opts&&num(it.a)!==null&&!it.noinput;
+      li.innerHTML=`<div class="xq-src">${it.src||''}</div><div class="xq-q">${it.q}${it.img?`<img loading="lazy" src="${it.img}" alt="Figure for this question">`:''}</div>`+
+        (it.opts?`<div class="xq-opts">${it.opts.map((o,k)=>`<label><input type="${it.multi?'checkbox':'radio'}" name="xq-${key}-${i}" value="${k}"><span>${o}</span></label>`).join('')}</div>`:'')+
+        `<div class="xq-row">${isNum?`<input type="text" inputmode="decimal" aria-label="Your answer" placeholder="${unit(it.a)?'answer in '+unit(it.a):'your answer'}">`:''}${(it.opts||isNum)?`<button type="button" class="xq-check">Check</button>`:''}<button type="button" class="xq-show">Show answer</button><span class="xq-fb" aria-live="polite"></span></div>`+
+        `<div class="xq-ans"><b class="xq-a">${it.a}</b><div class="xq-e">${it.e||''}</div>${(!it.opts&&!isNum)?`<div class="xq-self"><span class="small">Did you get it?</span><button type="button" data-v="1">Yes, I got it</button><button type="button" data-v="0">Not yet</button></div>`:''}</div>`;
+      ol.appendChild(li);
+      const ans=li.querySelector('.xq-ans'),fb=li.querySelector('.xq-fb');
+      const mark=v=>{st[id]=v;li.classList.toggle('ok',v===1);li.classList.toggle('no',v===0);upd()};
+      if(st[id]===1)li.classList.add('ok');else if(st[id]===0)li.classList.add('no');
+      li.querySelector('.xq-show').onclick=()=>ans.classList.toggle('show');
+      li.querySelectorAll('.xq-self button').forEach(b=>b.onclick=()=>mark(+b.dataset.v));
+      const chk=li.querySelector('.xq-check');
+      if(chk)chk.onclick=()=>{
+        if(it.opts){
+          const sel=[...li.querySelectorAll('input:checked')].map(x=>+x.value).sort().join(',');
+          if(!sel){fb.textContent='Pick an answer first.';fb.className='xq-fb';return}
+          const good=sel===[...it.c].sort().join(',');
+          li.querySelectorAll('.xq-opts label').forEach((l,k)=>{l.classList.toggle('right',it.c.includes(k));l.classList.toggle('wrong',!it.c.includes(k)&&l.querySelector('input').checked)});
+          fb.textContent=good?'✓ Correct':'✗ Not quite: see the green answer'+(it.multi?'s':'');fb.className='xq-fb '+(good?'ok':'no');ans.classList.add('show');mark(good?1:0);
+        }else{
+          const v=num(li.querySelector('input').value),t=num(it.a);
+          if(v===null){fb.textContent='Type a number first.';fb.className='xq-fb';return}
+          const good=Math.abs(v-t)<=Math.max(Math.abs(t)*0.015,1e-9);
+          fb.textContent=good?'✓ Correct':'✗ Not quite';fb.className='xq-fb '+(good?'ok':'no');ans.classList.add('show');mark(good?1:0);
+        }
+      };
+    });
+    host.querySelector('.xq-reset').onclick=()=>{for(const k in st)delete st[k];ol.querySelectorAll('li').forEach(l=>{l.classList.remove('ok','no');l.querySelector('.xq-ans').classList.remove('show');l.querySelector('.xq-fb').textContent='';l.querySelectorAll('input').forEach(x=>{x.checked=false;if(x.type==='text')x.value=''});l.querySelectorAll('label').forEach(x=>x.classList.remove('right','wrong'))});upd()};
+    upd();
+  }
+  window.xqRender=render;
+  /* click-to-zoom for lecture figures */
+  document.addEventListener('click',e=>{const img=e.target.closest('.figs img');if(!img)return;let d=document.querySelector('dialog.zoom');
+    if(!d){d=document.createElement('dialog');d.className='zoom';d.innerHTML='<img alt=""><p></p>';d.onclick=()=>d.close();document.body.appendChild(d)}
+    d.querySelector('img').src=img.src;d.querySelector('img').alt=img.alt;d.querySelector('p').textContent=img.alt;d.showModal()});
+})();
+
+xqRender(document.getElementById('xqLab'),[{"id": "F11", "src": "Final review Q11", "q": "Select all that are true for the DMM's ohms function.<ul><li>4-wire mode lets you measure resistance with any circuit, even ones that are powered on<\/li><li>A built-in current source applies current through the test leads<\/li><li>Hazardous voltages are present when the instrument indicates \"Overload\"<\/li><li>You will get better accuracy using the four-wire mode with low resistances<\/li><\/ul>", "img": null, "a": "Built-in current source ✔ · Better accuracy with 4-wire for low R ✔", "e": "The meter pushes a known current and reads the voltage. 4-wire removes lead resistance, which matters most for small R. Never measure ohms on a powered circuit; \"Overload\" just means out of range or open."}, {"id": "P10", "src": "Practice Q10", "q": "What is true for the four-wire measurement technique?<ul><li>It provides better accuracy, especially when lead resistance is significant relative to the resistance you want to measure<\/li><li>It reduces the potential for fire<\/li><li>It will fail if the resistance is large<\/li><li>It is used when the device under test is powered up<\/li><\/ul>", "img": null, "a": "Better accuracy when lead resistance is significant", "e": "Two wires carry the current, two separate wires sense the voltage right at the part, so lead resistance drops out."}, {"id": "F12", "src": "Final review Q12", "q": "For the circuit shown, V1 is 6.6 V, R1 is 29.6 kΩ, R2 is 15.8 kΩ. What is the potential of X relative to ground in volts?", "img": "https://cad281.github.io/ese123-fall2026/final/images/p29.jpg", "a": "2.2969 V", "e": "Voltage divider: Vx = V1·R2/(R1+R2) = 6.6 × 15.8 / 45.4 = 2.2969 V."}, {"id": "F13", "src": "Final review Q13", "q": "Same circuit: V1 is 2.6 V, R1 is 20.5 MΩ, R2 is 10.4 MΩ. What is the potential of X relative to ground in volts as measured by your 34461A DMM?", "img": "https://cad281.github.io/ese123-fall2026/final/images/p31.jpg", "a": "0.5178 V", "e": "Trick question: the DMM's 10 MΩ input is in parallel with R2. R2‖10 MΩ = 10.4·10/20.4 = 5.098 MΩ. Vx = 2.6 × 5.098/(20.5 + 5.098) = 0.5178 V. Without the meter it would be 0.857 V. Megaohm resistors = think loading."}, {"id": "PQ4", "src": "Practice set Q4 · Circuits", "q": "V1 = 4.2 V, R1 = 27.9 MΩ, R2 = 10.8 MΩ. Potential of X as measured by your 34461A DMM?", "img": "https://cad281.github.io/ese123-fall2026/practice/images/q4.jpg", "a": "0.6590 V", "e": "DMM (10 MΩ) loads R2: R2‖10 M = 5.192 MΩ. Vx = 4.2 × 5.192/(27.9 + 5.192) = 0.6590 V."}, {"id": "P7", "src": "Practice Q7", "q": "Two resistors form a divider. One is 10 kΩ; the other must be larger than 10 kΩ. Input is 11.00 V and the desired output is 8.00 V. What is the other resistor in ohms?", "img": null, "a": "26,667 Ω", "e": "Output is taken across the larger resistor R: 8 = 11·R/(R + 10k) → 8R + 80k = 11R → R = 80k/3 = 26,667 Ω."}, {"id": "M2-0", "src": "Midterm review · Lab 2", "q": "A 3 V and a 2 V source are in series (same direction) with 1 kΩ. Find the current. What if the 2 V source is flipped?", "a": "5 mA; flipped: 1 mA", "e": "Same direction: V = 3 + 2 = 5 V → I = 5/1000 = 5 mA\nFlipped: V = 3 − 2 = 1 V → I = 1 mA"}, {"id": "M2-1", "src": "Midterm review · Lab 2", "q": "Find the series and parallel combinations of 220 Ω and 330 Ω.", "a": "Series 550 Ω, parallel 132 Ω", "e": "Series: 220 + 330 = 550 Ω\nParallel: 220·330/(220 + 330) = 72600/550 = 132 Ω\nCheck: 132 &lt; 220 ✔"}, {"id": "M2-2", "src": "Midterm review · Lab 2", "q": "Three 3 kΩ resistors are in parallel. What is the total?", "a": "1 kΩ", "e": "Equal resistors in parallel: R/n = 3k/3 = 1 kΩ"}, {"id": "M2-3", "src": "Midterm review · Lab 2", "q": "5 V is across a 470 Ω ±10% resistor. What are the minimum and maximum currents?", "a": "9.67 mA to 11.82 mA", "e": "R_min = 470 × 0.9 = 423 Ω → I_max = 5/423 = 11.82 mA\nR_max = 470 × 1.1 = 517 Ω → I_min = 5/517 = 9.67 mA"}, {"id": "M2-4", "src": "Midterm review · Lab 2", "q": "A small resistor reads 0.52 Ω with the test leads, and 0.30 Ω after nulling the leads. What is the resistance of each lead?", "a": "0.11 Ω each", "e": "Both leads = 0.52 − 0.30 = 0.22 Ω\nEach lead = 0.22/2 = 0.11 Ω"}, {"id": "M2-5", "src": "Midterm review · Lab 2", "q": "A divider of two 10 MΩ resistors is fed 10 V. What should V_out be? What does a 10 MΩ DMM actually read across the bottom resistor?", "a": "Should be 5 V; DMM reads 3.33 V", "e": "Ideal: 10 × 10/(10 + 10) = 5 V\nDMM in parallel: 10M ∥ 10M = 5 MΩ\nV = 10 × 5/(10 + 5) = 3.33 V. The meter loads the circuit."}, {"id": "M2-6", "src": "Midterm review · Lab 2", "q": "Design a divider that turns 9 V into 3 V. R₁ (top) = 10 kΩ. Find R₂.", "a": "R₂ = 5 kΩ", "e": "3 = 9·R₂/(10k + R₂)\n3·10k + 3R₂ = 9R₂ → 30k = 6R₂ → R₂ = 5 kΩ"}, {"id": "M2-7", "src": "Midterm review · Lab 2", "q": "You put the DMM in current mode directly across a resistor that is connected to a supply. What happens?", "a": "It shorts the resistor", "e": "An ammeter is almost 0 Ω. In parallel it shorts the part, so a large current flows from the supply and can blow the meter’s fuse. An ammeter must go in series."}, {"id": "M2-8", "src": "Midterm review · Lab 2", "q": "In a series loop, V_S = 6.00 V, V_R1 = 2.48 V, V_R2 = 3.50 V. Does KVL hold? What is the % difference?", "a": "Yes, within 0.33%", "e": "V_R1 + V_R2 = 5.98 V\n(5.98 − 6.00)/6.00 × 100% = −0.33%: KVL holds within meter accuracy."}, {"id": "M2-9", "src": "Midterm review · Lab 2", "q": "Why must you never measure resistance in a powered circuit?", "a": "The ohmmeter uses its own current", "e": "The DMM finds R by sending a small known current and measuring V. An outside source adds its own voltage and current, so the reading is wrong, and the meter can be damaged."}, {"id": "M2-10", "src": "Midterm review · Lab 2", "q": "KVL — the idea: A charge goes once around a closed DC circuit and returns to its starting point. Why must the signed voltage changes add to zero?", "a": "It returns to the same electric potential.", "e": "Kirchhoff’s voltage law (KVL) is an energy balance for the circuit model used in these labs.\nA voltage is an electric-potential difference. After a complete loop, the starting and ending points are the same, so the net potential change is zero.\nCount a rise as positive and a drop as negative. The source’s rise balances the drops; the individual voltages do not all have to be zero."}, {"id": "M2-11", "src": "Midterm review · Lab 2", "q": "KVL — missing drop: Going clockwise around one loop, you cross a 12 V source from − to +, then resistor drops of 3 V, 4 V, and Vx. Find Vx.", "a": "Vx = 5 V.", "e": "Predict: the three drops must total 12 V.\nWrite KVL in the stated direction: +12 − 3 − 4 − Vx = 0.\nVx = 12 − 3 − 4 = 5 V.\nCheck: +12 − 3 − 4 − 5 = 0 V. Do not add all four voltages as positive numbers."}, {"id": "M2-12", "src": "Midterm review · Lab 2", "q": "KVL — opposing sources: In a clockwise loop traversal, a 9 V source is crossed from − to + and a 3 V source from + to −. Two series resistors are 1 kΩ and 2 kΩ. Assume clockwise current. Find the current and each resistor’s drop.", "a": "I = 2 mA clockwise; drops are 2 V and 4 V.", "e": "Predict: the sources oppose, so the available rise is 9 − 3 = 6 V.\nTotal resistance = 1 kΩ + 2 kΩ = 3 kΩ = 3000 Ω.\nKVL: +9 − 3 − I(1000) − I(2000) = 0.\nI = 6/3000 = 0.002 A = 2 mA, positive in the assumed clockwise direction.\nDrops: I × 1 kΩ = 2 V; I × 2 kΩ = 4 V.\nCheck: +9 − 3 − 2 − 4 = 0 V."}, {"id": "M2-13", "src": "Midterm review · Lab 2", "q": "KVL — a negative result: Going around a loop gives +5 V − 8 V + Vx = 0. Vx is defined as the voltage rise in your traversal direction. Find Vx. What would a negative value have meant?", "a": "Vx = +3 V, a rise in the stated direction.", "e": "Solve: 5 − 8 + Vx = 0, so Vx = +3 V.\nCheck: 5 − 8 + 3 = 0 V.\nA negative Vx would mean an actual drop in the traversal direction, opposite to the assumed rise. A minus sign describes the reference polarity; it does not automatically mean a faulty component."}, {"id": "M2-14", "src": "Midterm review · Lab 2", "q": "KCL — the idea: A steady DC current reaches a wire junction and splits into two branches. Does each branch have to carry half the incoming current? Explain.", "a": "No. The branch currents must add to the incoming current, but they need not be equal.", "e": "Kirchhoff’s current law (KCL) is charge balance: total current entering a node equals total current leaving it.\nIn a steady DC circuit, charge does not keep piling up at the junction.\nFor a 10 mA incoming current, 3 mA and 7 mA leaving satisfy KCL, just as 5 mA and 5 mA do.\nHow the current divides depends on the connected branches, not KCL alone."}, {"id": "M2-15", "src": "Midterm review · Lab 2", "q": "KCL — missing branch: Currents of 8 mA and 3 mA enter a node. A 4 mA current and an unknown Ix leave it. Find Ix and check your answer.", "a": "Ix = 7 mA leaving.", "e": "Predict: total entering is 8 + 3 = 11 mA, so the two outgoing currents must total 11 mA.\nKCL: 8 + 3 = 4 + Ix.\nIx = 11 − 4 = 7 mA leaving.\nCheck: 11 mA in = 4 + 7 = 11 mA out.\nKeep all currents in the same unit before adding them."}, {"id": "M2-16", "src": "Midterm review · Lab 2", "q": "KCL — a negative current: A node has 2 mA entering and 5 mA leaving. You draw Ix leaving too. Find Ix. Which way does that current actually flow?", "a": "Ix = −3 mA relative to the drawn arrow; actually 3 mA enters.", "e": "Use the arrows as drawn: 2 = 5 + Ix, with all values in mA.\nIx = 2 − 5 = −3 mA.\nThe negative sign means the actual current is opposite the assumed outgoing arrow: 3 mA enters.\nCheck using actual directions: 2 + 3 = 5 mA entering, matching the 5 mA leaving.\nDo not change −3 to +3 without also reversing the direction."}, {"id": "M2-17", "src": "Midterm review · Lab 2", "q": "KCL — check readings: In a steady DC circuit, you record 10.0 mA entering a junction and 6.0 mA and 3.0 mA leaving. Can these be exact values for all the branches? What should you check?", "a": "No. There is a 1.0 mA imbalance; check for a missing branch and measurement issues.", "e": "Total leaving = 6.0 + 3.0 = 9.0 mA.\nImbalance = 10.0 − 9.0 = 1.0 mA.\nThese cannot all be exact steady-state values for the complete node. KCL is not a rule that stops working when readings disagree.\nCheck whether a branch was omitted, the arrows and meter polarities are consistent, and the readings describe the same circuit state. Moving an ammeter can change the circuit.\nMeter uncertainty could contribute, but its specifications are needed to decide whether a 1.0 mA difference is plausible. Turn the output off before rewiring a current measurement."}],'ese123-lab2-exam');})();
+</script>
+</section>
+<!--XQ-END-->
 <section class="lab" id="formulas">
   <div class="steps-tag">Keep this open during the lab</div>
   <h2>6 · Formula sheet: what, when, and an example</h2>
